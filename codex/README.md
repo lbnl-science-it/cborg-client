@@ -4,11 +4,14 @@ Configuration files for [OpenAI Codex CLI](https://github.com/openai/codex) usin
 
 ## Setup
 
-1. Copy `config.toml` to `~/.codex/config.toml` (or merge the `[model_providers.cborg]` block into your existing config).
-2. Copy the profile files you want to use into `~/.codex/`:
+1. Copy `config.toml` to `~/.codex/config.toml` (or merge the `[model_providers.cborg]` block and the
+   `model_catalog_json` line into your existing config).
+2. Copy the model catalog and the profile files you want to use into `~/.codex/`. The catalog tells
+   Codex the context window and compaction threshold of each CBorg coder model:
 
 ```bash
 cp config.toml ~/.codex/config.toml
+cp cborg-model-catalog.json ~/.codex/
 cp cborg-gpt-mini.config.toml ~/.codex/
 cp cborg-gpt-large.config.toml ~/.codex/
 cp cborg-gemini-pro.config.toml ~/.codex/
@@ -39,7 +42,7 @@ codex --profile cborg-gpt-large
 
 | Profile | Model | Notes |
 |---------|-------|-------|
-| (none) | `cborg-coder-max` | Default, set in `config.toml` -- free, experimental, 600K context |
+| (none) | `cborg-coder-max` | Default, set in `config.toml` -- free, experimental, 131K context |
 | `cborg-gpt-mini` | `gpt-5.4-mini` | Cost-effective, medium reasoning |
 | `cborg-gpt-large` | `gpt-5.5` | High reasoning, ~10x cost of mini |
 | `cborg-gemini-pro` | `gemini-pro-high` | Gemini Pro via CBorg |

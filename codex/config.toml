@@ -5,12 +5,12 @@
 
 # Default model, used when no --profile is given (and always by the Codex App and VSCode Extension).
 # A top-level `profile = "..."` key is not accepted.
-# cborg-coder-max is free and experimental; context is capped at 600K and auto-compacted at 400K
-# to keep long sessions responsive.
+# cborg-coder-max is free and experimental.
+# The model catalog gives Codex each CBorg model's real context window and auto-compaction
+# threshold. Download cborg-model-catalog.json to ~/.codex/ as well.
 model = "cborg-coder-max"
 model_reasoning_effort = "high"
-model_context_window = 600000
-model_auto_compact_token_limit = 400000
+model_catalog_json = "~/.codex/cborg-model-catalog.json"
 model_provider = "cborg"
 personality = "pragmatic"
 

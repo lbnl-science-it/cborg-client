@@ -1,0 +1,131 @@
+{
+  "models": [
+    {
+      "slug": "cborg-coder-max",
+      "display_name": "CBorg Coder Max",
+      "context_window": 131072,
+      "auto_compact_token_limit": 111411,
+      "tool_output_token_limit": 10000,
+      "default_reasoning_level": "high",
+      "supported_reasoning_levels": [
+        {
+          "effort": "high",
+          "description": "High-effort coding"
+        }
+      ],
+      "shell_type": "shell_command",
+      "visibility": "list",
+      "supported_in_api": true,
+      "priority": 0,
+      "base_instructions": "You are Codex, a coding assistant. Follow the user\u2019s instructions, inspect relevant files before editing, preserve existing work, and verify changes when possible.",
+      "supports_reasoning_summaries": false,
+      "support_verbosity": false,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "supports_parallel_tool_calls": false,
+      "experimental_supported_tools": [],
+      "input_modalities": [
+        "text"
+      ],
+      "prefer_websockets": false,
+      "description": "High-effort coding (max input 131,072 tokens)",
+      "max_context_window": 131072
+    },
+    {
+      "slug": "cborg-coder",
+      "display_name": "CBorg Coder",
+      "context_window": 196608,
+      "auto_compact_token_limit": 167116,
+      "tool_output_token_limit": 10000,
+      "default_reasoning_level": "medium",
+      "supported_reasoning_levels": [
+        {
+          "effort": "medium",
+          "description": "Everyday coding"
+        }
+      ],
+      "shell_type": "shell_command",
+      "visibility": "list",
+      "supported_in_api": true,
+      "priority": 1,
+      "base_instructions": "You are Codex, a coding assistant. Follow the user\u2019s instructions, inspect relevant files before editing, preserve existing work, and verify changes when possible.",
+      "supports_reasoning_summaries": false,
+      "support_verbosity": false,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "supports_parallel_tool_calls": false,
+      "experimental_supported_tools": [],
+      "input_modalities": [
+        "text"
+      ],
+      "prefer_websockets": false,
+      "description": "Everyday coding (max input 196,608 tokens)",
+      "max_context_window": 196608
+    },
+    {
+      "slug": "cborg-coder-fast",
+      "display_name": "CBorg Coder Fast",
+      "context_window": 196608,
+      "auto_compact_token_limit": 167116,
+      "tool_output_token_limit": 10000,
+      "default_reasoning_level": "low",
+      "supported_reasoning_levels": [
+        {
+          "effort": "low",
+          "description": "Low-latency coding"
+        }
+      ],
+      "shell_type": "shell_command",
+      "visibility": "list",
+      "supported_in_api": true,
+      "priority": 2,
+      "base_instructions": "You are Codex, a coding assistant. Follow the user\u2019s instructions, inspect relevant files before editing, preserve existing work, and verify changes when possible.",
+      "supports_reasoning_summaries": false,
+      "support_verbosity": false,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "supports_parallel_tool_calls": false,
+      "experimental_supported_tools": [],
+      "input_modalities": [
+        "text"
+      ],
+      "prefer_websockets": false,
+      "description": "Low-latency coding (max input 196,608 tokens)",
+      "max_context_window": 196608
+    },
+    {
+      "slug": "cborg-coder-ultra",
+      "display_name": "CBorg Coder Ultra",
+      "context_window": 917504,
+      "auto_compact_token_limit": 779878,
+      "tool_output_token_limit": 10000,
+      "default_reasoning_level": null,
+      "supported_reasoning_levels": [],
+      "shell_type": "shell_command",
+      "visibility": "list",
+      "supported_in_api": true,
+      "priority": 3,
+      "base_instructions": "You are Codex, a coding assistant. Follow the user\u2019s instructions, inspect relevant files before editing, preserve existing work, and verify changes when possible.",
+      "supports_reasoning_summaries": false,
+      "support_verbosity": false,
+      "truncation_policy": {
+        "mode": "tokens",
+        "limit": 10000
+      },
+      "supports_parallel_tool_calls": false,
+      "experimental_supported_tools": [],
+      "input_modalities": [
+        "text"
+      ],
+      "prefer_websockets": false,
+      "description": "Long-context coding (max input 917,504 tokens)",
+      "max_context_window": 917504
+    }
+  ]
+}
